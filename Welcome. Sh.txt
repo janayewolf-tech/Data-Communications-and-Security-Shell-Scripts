@@ -1,0 +1,31 @@
+Welcome. Sh
+#!/bin/bash
+#Good Morning
+HOUR=`date +%H`
+if  [  $HOUR -le 12  ]; then
+    echo "Good Morning"
+fi
+HOUR=`date +%H`
+if  [  $HOUR -ge 17  ]; then
+    echo "Good Evening"
+fi
+#!/bin/bash
+#TGIF
+DAYOFWEEK=$(date +%A)
+case $DAYOFWEEK in
+   "Friday")
+echo "Thank goodness it is Friday!"
+    ;;
+    "Monday")
+            echo "I hate Mondays"
+    ;;
+    "Wednesday")
+            echo "It's the middle of the week!"
+    ;;
+    "Tuesday"|"Thursday")
+        echo "Class today!"
+    ;;
+   *)
+            echo "Must be the weekend!"
+    ;;
+Esac

@@ -1,0 +1,26 @@
+coursegrade.sh
+#!/bin/bash
+# coursegrade.sh - Calculate student course grade
+if [ $# -ne 3 ]; then
+    echo "The correct way to run the program is coursegrade.sh Giddens 75 85"
+    exit 1
+fi
+LASTNAME=$1
+GRADE1=$2
+GRADE2=$3
+if [ $GRADE1 -ge $GRADE2 ]; then
+    GRADE=$GRADE1
+else
+    GRADE=$GRADE2
+fi
+if [ $GRADE -ge 90 ]; then
+    LETTER="A"
+elif [ $GRADE -ge 80 ]; then
+    LETTER="B"
+elif [ $GRADE -ge 70 ]; then
+    LETTER="C"
+else
+    LETTER="F"
+fi
+echo "$LASTNAME earned: $LETTER with a grade of $GRADE"
+exit 0

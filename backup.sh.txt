@@ -1,0 +1,8 @@
+backup.sh
+#!/bin/bash
+if  [  !   -d   /home/wolf/backup  ];   then
+     mkdir  /home/wolf/backup
+fi
+DATE=`date +%F`
+tar  -zcf   /home/wolf/backup/bin$DATE.tgz     /home/wolf/bin
+echo  Backup complete
